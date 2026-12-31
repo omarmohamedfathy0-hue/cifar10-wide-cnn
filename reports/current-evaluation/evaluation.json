@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "project": "cifar",
+  "evaluation_date": "2026-12-31",
+  "evaluation_scope": "Local evaluation of the saved AI Studio inference bundle",
+  "publication_scope": "Aggregate evidence only; no images, raw reviews, individual input identifiers or model weights",
+  "original_training_reproduced_in_this_batch": false,
+  "evidence_type": "fresh_full_deployed_onnx_evaluation",
+  "dataset": "Official CIFAR-10 test partition",
+  "labels": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "dataset_sha256": {
+    "test_partition": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831",
+    "class_metadata": "f962466ef690d46b226450fb9aadc74ba4bc64a76aa526b5827fe4bc5c7125cb",
+    "training_partition_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+    "training_partition_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+    "training_partition_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+    "training_partition_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+    "training_partition_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+  },
+  "model_sha256": "dfd8f800adf36c5fb0fe115a07c4f71ce08ca9ed4726190cb1d520587493a0d3",
+  "metrics": {
+    "sample_size": 10000,
+    "correct": 9074,
+    "accuracy": 0.9074,
+    "macro_f1": 0.907486387946063,
+    "balanced_accuracy": 0.9073999999999998,
+    "per_class_precision": [
+      0.903921568627451,
+      0.9464816650148662,
+      0.8807157057654076,
+      0.806483300589391,
+      0.907185628742515,
+      0.8701825557809331,
+      0.9402834008097166,
+      0.9422680412371134,
+      0.9507537688442211,
+      0.9284294234592445
+    ],
+    "per_class_recall": [
+      0.922,
+      0.955,
+      0.886,
+      0.821,
+      0.909,
+      0.858,
+      0.929,
+      0.914,
+      0.946,
+      0.934
+    ],
+    "per_class_f1": [
+      0.9128712871287129,
+      0.9507217521154802,
+      0.8833499501495514,
+      0.8136769078295342,
+      0.9080919080919081,
+      0.86404833836858,
+      0.9346076458752515,
+      0.9279187817258885,
+      0.9483709273182958,
+      0.9312063808574277
+    ],
+    "confusion": [
+      [
+        922,
+        6,
+        18,
+        8,
+        3,
+        1,
+        1,
+        6,
+        23,
+        12
+      ],
+      [
+        6,
+        955,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        4,
+        33
+      ],
+      [
+        20,
+        0,
+        886,
+        28,
+        25,
+        12,
+        18,
+        5,
+        3,
+        3
+      ],
+      [
+        8,
+        3,
+        26,
+        821,
+        27,
+        74,
+        16,
+        13,
+        7,
+        5
+      ],
+      [
+        6,
+        1,
+        20,
+        22,
+        909,
+        13,
+        14,
+        12,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        13,
+        84,
+        17,
+        858,
+        4,
+        16,
+        1,
+        1
+      ],
+      [
+        5,
+        1,
+        24,
+        25,
+        6,
+        6,
+        929,
+        2,
+        1,
+        1
+      ],
+      [
+        9,
+        1,
+        15,
+        21,
+        14,
+        22,
+        0,
+        914,
+        1,
+        3
+      ],
+      [
+        30,
+        3,
+        2,
+        4,
+        0,
+        0,
+        2,
+        1,
+        946,
+        12
+      ],
+      [
+        9,
+        38,
+        2,
+        4,
+        0,
+        0,
+        4,
+        1,
+        8,
+        934
+      ]
+    ]
+  },
+  "integrity": {
+    "exact_train_overlap": 0,
+    "unique_test_rgb": 10000,
+    "matches_historical_original_pytorch_confusion": true
+  },
+  "limitations": [
+    "No complete 30-epoch original training run was reproduced in this batch.",
+    "The historical original training notebook monitored this official test set during training, so its score is not an independent performance estimate.",
+    "This test set was previously evaluated; this rerun establishes reproducibility, not an unseen benchmark.",
+    "Zero exact RGB overlap does not rule out all near duplicates or other leakage."
+  ]
+}

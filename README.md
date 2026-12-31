@@ -4,6 +4,12 @@ How far can a simple stack of convolutional blocks go on 32 × 32 images? This n
 
 [Open the notebook](experiment.ipynb) · [Dependencies](requirements.txt)
 
+## Current evaluation · December 31, 2026
+
+The saved AI Studio ONNX model correctly classified **9,074/10,000 official test images (90.74%)**, with macro F1 **0.9075**. No exact RGB matches were found between the official training and test partitions. The historical original training notebook monitored this test set during training, so the score is not an independent performance estimate. This rerun reproduces the saved checkpoint on previously evaluated data; the complete original 30-epoch training run remains incomplete.
+
+[Evaluation details and limitations](reports/current-evaluation/EVALUATION.md) · [Aggregate metrics](reports/current-evaluation/evaluation.json)
+
 ## Model and evaluation
 
 | Stage | Output shape per image |
@@ -52,6 +58,6 @@ Run `python -m unittest discover -s . -v` with the notebook dependencies install
 
 ## Provenance and limits
 
-Adapted from the Kaggle notebooks by `omarmohamedfathy` ([`lenet`](https://www.kaggle.com/code/omarmohamedfathy/lenet)). Access to an original notebook may require permission. Data and trained weights stay local.
+Adapted from the Kaggle notebooks by `omarmohamedfathy` ([`lenet`](https://www.kaggle.com/code/omarmohamedfathy/lenet)). Access to an original notebook may require permission. Dataset files and trained weights are not distributed in this repository.
 
-**Verification.** A short CPU run with synthetic examples and reduced settings checked training, checkpoint restoration and evaluation using Python 3.12 and PyTorch 2.13. The original local checkpoint also returned ten finite scores summing to one for each of four JPEG examples, and the Gradio page loaded on localhost. These checks cover execution only. Performance on the full dataset remains unverified.
+**Verification.** A short CPU run with synthetic examples and reduced settings checked training, checkpoint restoration and evaluation using Python 3.12 and PyTorch 2.13. The original local checkpoint also returned ten finite scores summing to one for each of four JPEG examples, and the Gradio page loaded on localhost. Those checks cover execution only. The saved checkpoint now has the full official-test inference evaluation linked above; the complete original training run has not been reproduced.
